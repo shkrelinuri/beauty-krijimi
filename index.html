@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Beauty Krijimi | Sallon bukurie në Shkodër</title>
+<meta name="description" content="Sallon bukurie në Shkodër: balayage, ngjyrosje, stilim flokësh dhe manikyr. Zgjidhni nuancën dhe rezervoni në WhatsApp. Tel. 069 228 1321.">
+<meta name="theme-color" content="#151517">
+<meta property="og:title" content="Beauty Krijimi, Shkodër">
+<meta property="og:description" content="Zgjidhni nuancën, ne bëjmë pjesën tjetër. Rezervoni në WhatsApp.">
+<meta property="og:type" content="website">
+<link rel="icon" href="images/logo.jpg">
+<link rel="stylesheet" href="css/style.css">
+<!-- Të dhënat që lexon Google për biznesin -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BeautySalon",
+  "name": "Beauty Krijimi",
+  "telephone": "+355692281321",
+  "address": { "@type": "PostalAddress", "addressLocality": "Shkodër", "addressCountry": "AL" },
+  "geo": { "@type": "GeoCoordinates", "latitude": 42.0669105, "longitude": 19.5162208 },
+  "sameAs": ["https://www.instagram.com/beauty.krijimi/"],
+  "openingHoursSpecification": [
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"], "opens": "08:30", "closes": "13:00" },
+    { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"], "opens": "15:00", "closes": "19:00" }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#permbajtja" data-en="Skip to content">Kalo te përmbajtja</a>
+
+<!-- ============ KREU ============ -->
+<header class="top">
+  <a class="logo" href="#kreu"><img src="images/logo.jpg" width="300" height="300" alt=""><span>Beauty Krijimi</span></a>
+  <nav id="menu" class="nav" aria-label="Menuja kryesore">
+    <a href="#sherbimet" data-en="Services">Shërbimet</a>
+    <a href="#salloni" data-en="The salon">Salloni</a>
+    <a href="#dhurate" data-en="Gift card">Kartë dhuratë</a>
+    <a href="#pyetje" data-en="Questions">Pyetje</a>
+    <a href="#kontakt" data-en="Contact">Kontakt</a>
+  </nav>
+  <select class="lang" id="lang" aria-label="Gjuha, Lingua, Language"><option value="sq">Shqip</option><option value="it">Italiano</option><option value="en">English</option></select>
+  <a class="btn btn-small" href="#takim" data-en="Book">Rezervo</a>
+  <button class="burger" type="button" aria-expanded="false" aria-controls="menu" aria-label="Menu"><i></i><i></i></button>
+</header>
+
+<main id="permbajtja">
+
+<!-- ============ HYRJA: ZGJEDHJA E NUANCËS ============ -->
+<section class="hero" id="kreu">
+  <canvas id="hair" aria-hidden="true"></canvas>
+  <div class="hero-text">
+    <h1 data-en="Choose the shade. We do the rest.">Zgjidhni nuancën. Pjesën tjetër e bëjmë ne.</h1>
+    <p class="intro" data-en="Six balayage looks made in our salon in Shkodër. Tap one to see it.">Gjashtë balayage të bëra në sallonin tonë në Shkodër. Prekni njërën për ta parë.</p>
+    <fieldset class="swatches" id="swatches"><legend class="sr" data-en="Balayage shades">Nuancat e balayage-it</legend></fieldset>
+    <div class="picked" aria-live="polite">
+      <h2 id="shade-name"></h2>
+      <p id="shade-text"></p>
+    </div>
+    <div class="actions">
+      <button class="btn" type="button" id="want" data-en="I want this shade">E dua këtë nuancë</button>
+      <a class="btn btn-line" href="tel:+355692281321"><span data-en="Call">Telefono</span> 069 228 1321</a>
+    </div>
+    <p class="status" id="status" role="status"></p>
+  </div>
+  <div class="mirror" id="mirror"><span></span><span></span><span></span><span></span>
+    <div class="glass"><img id="shade-img" src="images/beige-blonde.jpg" width="900" height="1500" alt="" fetchpriority="high"></div>
+  </div>
+</section>
+
+<!-- ============ VLERËSIMET ============ -->
+<section class="reviews" aria-labelledby="t-vl">
+  <h2 id="t-vl" data-en="102 of our 104 Google reviews are five stars">102 nga 104 vlerësimet tona në Google janë me pesë yje</h2>
+  <div>
+    <blockquote><p data-en="“The team has done an incredible job.”">“Ekipi ka bërë një punë të jashtëzakonshme.”</p>
+      <footer data-en="DD Meloury, Google review">DD Meloury, vlerësim në Google (përkthyer)</footer></blockquote>
+    <p class="mention" data-en="Clients most often mention the welcoming staff, the atmosphere, the styling and the attention to detail.">Klientet përmendin më shpesh stafin mikpritës, atmosferën, stilimin dhe kujdesin për detajet.</p>
+    <a class="link" href="https://www.google.com/maps/search/?api=1&query=Beauty+Krijimi+Shkod%C3%ABr" target="_blank" rel="noopener" data-en="Read the reviews on Google">Lexoni vlerësimet në Google</a>
+  </div>
+</section>
+
+<!-- ============ SHËRBIMET ============
+     Për të shtuar një shërbim: kopjoni një <li> dhe ndryshoni tekstin dhe data-add. -->
+<section class="services" id="sherbimet" aria-labelledby="t-sh">
+  <div class="services-head">
+    <h2 id="t-sh" data-en="Add what you want, we plan the time">Shtoni çfarë doni, kohën e organizojmë ne</h2>
+    <p data-en="Choose one or more services. They go straight into your booking message.">Zgjidhni një ose disa shërbime. Shkojnë direkt në mesazhin e rezervimit.</p>
+  </div>
+  <div class="panels">
+    <section class="panel"><h3 data-en="Hair">Flokë</h3>
+      <ul>
+        <li><div><b>Balayage</b><p data-en="Soft lightening by hand, with no hard line when it grows out. About 3 to 5 hours.">Çelje e butë me dorë, pa vijë të fortë kur rritet floku. Rreth 3 deri në 5 orë.</p></div><button type="button" data-add="Balayage"></button></li>
+        <li><div><b data-en="Colouring">Ngjyrosje</b><p data-en="Full colour, roots or colour correction.">Ngjyrë e plotë, rrënjë ose korrigjim ngjyre.</p></div><button type="button" data-add="Ngjyrosje"></button></li>
+        <li><div><b data-en="Blow-dry and styling">Fenë dhe stilim</b><p data-en="Straight, waves or an updo for an occasion.">Drejt, me valë ose të kapura për një rast të veçantë.</p></div><button type="button" data-add="Fenë dhe stilim"></button></li>
+        <li><div><b data-en="Haircut">Prerje</b><p data-en="From a trim of the ends to a new shape.">Nga majat deri te një formë e re.</p></div><button type="button" data-add="Prerje"></button></li>
+        <li><div><b data-en="Hair treatment">Trajtim për flokët</b><p data-en="Moisture and repair, especially after lightening.">Hidratim dhe rigjenerim, sidomos pas çeljes.</p></div><button type="button" data-add="Trajtim për flokët"></button></li>
+      </ul>
+    </section>
+    <section class="panel"><h3 data-en="Nails">Thonj</h3>
+      <ul>
+        <li><div><b data-en="Manicure">Manikyr</b><p data-en="Shape, cuticles and polish.">Formë, kutikula dhe llak.</p></div><button type="button" data-add="Manikyr"></button></li>
+        <li><div><b data-en="Gel nails">Thonj me xhel</b><p data-en="French, nude or a design of your choice.">French, nude ose dizajn sipas dëshirës.</p></div><button type="button" data-add="Thonj me xhel"></button></li>
+        <li><div><b data-en="Pedicure">Pedikyr</b><p data-en="Full foot care and polish.">Kujdes i plotë për këmbët dhe llak.</p></div><button type="button" data-add="Pedikyr"></button></li>
+      </ul>
+    </section>
+    <section class="panel"><h3 data-en="Face and events">Fytyrë dhe evente</h3>
+      <ul>
+        <li><div><b data-en="Make-up">Grim</b><p data-en="Light for the day or full for the evening.">I lehtë për ditën ose i plotë për mbrëmjen.</p></div><button type="button" data-add="Grim"></button></li>
+        <li><div><b data-en="Eyebrows">Vetulla</b><p data-en="Shaping and tinting.">Formësim dhe ngjyrosje.</p></div><button type="button" data-add="Vetulla"></button></li>
+        <li><div><b data-en="Brides and celebrations">Nuse dhe festa</b><p data-en="Hair, make-up and nails on the same day.">Flokë, grim dhe thonj në të njëjtën ditë.</p></div><button type="button" data-add="Nuse ose festë"></button></li>
+      </ul>
+    </section>
+  </div>
+  <p class="price-note" data-en="The price depends on the length and condition of your hair. You hear it at the consultation, before we start.">Çmimi varet nga gjatësia dhe gjendja e flokut. E merrni vesh në konsultë, para se të fillojmë.</p>
+</section>
+
+<!-- ============ SALLONI DHE RADHA E PUNËS ============ -->
+<section class="salon" id="salloni" aria-labelledby="t-sa">
+  <figure class="s1"><img src="images/salla.jpg" width="1000" height="1103" loading="lazy" alt="Zona e larjes së flokëve me mure të zeza, logo ari dhe orë ari" data-en-alt="Hair washing area with black walls, a gold logo and a gold clock"></figure>
+  <div class="salon-text">
+    <h2 id="t-sa" data-en="How a balayage day goes">Si shkon një ditë balayage</h2>
+    <ol>
+      <li><h3 data-en="We talk first">Flasim më parë</h3><p data-en="Show us a photo you like. We look at your hair and say what is possible in one visit.">Na tregoni një foto që ju pëlqen. Shohim flokun dhe ju themi çfarë arrihet në një vizitë.</p></li>
+      <li><h3 data-en="We lighten">Bëjmë çeljen</h3><p data-en="Strand by strand, by hand, so the light falls naturally.">Fije pas fijeje, me dorë, që drita të bjerë natyrshëm.</p></li>
+      <li><h3 data-en="We wash and tone">Lajmë dhe tonojmë</h3><p data-en="The toner gives the final shade: beige, caramel, vanilla.">Toneri jep nuancën përfundimtare: bezhë, karamel, vanilje.</p></li>
+      <li><h3 data-en="We style">Stilojmë</h3><p data-en="You leave with finished hair and know how to care for it at home.">Dilni me flokë gati dhe e dini si t’i mbani në shtëpi.</p></li>
+    </ol>
+  </div>
+  <figure class="s2"><img src="images/pasqyrat.jpg" width="1000" height="1055" loading="lazy" alt="Flokë të gjatë me reflekse karamel përballë pasqyrave me korniza ari" data-en-alt="Long hair with caramel highlights in front of gold-framed mirrors"></figure>
+  <figure class="s3"><img src="images/raftet.jpg" width="1000" height="1103" loading="lazy" alt="Raftet me produkte për flokët në sallon" data-en-alt="Shelves with hair products in the salon"></figure>
+  <figure class="s4"><img src="images/valezim.jpg" width="1000" height="950" loading="lazy" alt="Flokë kafe të gjatë me valë, parë nga pas" data-en-alt="Long brown hair with waves, seen from behind"></figure>
+</section>
+
+<!-- ============ KARTË DHURATË ============ -->
+<section class="gift" id="dhurate" aria-labelledby="t-dh">
+  <div class="card" aria-hidden="true">
+    <img src="images/logo.jpg" width="300" height="300" alt="" loading="lazy">
+    <p class="card-t" data-en="Gift card">Kartë dhuratë</p>
+    <p class="card-n" id="c-to"></p>
+    <p class="card-f"><span id="c-what"></span><span id="c-from"></span></p>
+  </div>
+  <form id="gift" novalidate>
+    <h2 id="t-dh" data-en="Give her a day at the salon">Dhuroni një ditë në sallon</h2>
+    <div class="fields">
+      <label for="g-to"><span data-en="For">Për</span><input id="g-to" maxlength="28" autocomplete="off"></label>
+      <label for="g-from"><span data-en="From">Nga</span><input id="g-from" maxlength="28" autocomplete="off"></label>
+      <label for="g-what" class="wide"><span data-en="What is it for">Për çfarë</span>
+        <select id="g-what"><option data-en="Whatever she wants">Çfarë të dojë vetë</option><option data-en="Balayage">Balayage</option><option data-en="Blow-dry and styling">Fenë dhe stilim</option><option data-en="Manicure">Manikyr</option></select></label>
+    </div>
+    <p class="error" id="g-error" role="alert"></p>
+    <button class="btn" type="submit" data-en="Order on WhatsApp">Porosit në WhatsApp</button>
+  </form>
+</section>
+
+<!-- ============ REZERVIMI ============ -->
+<section class="booking" id="takim" aria-labelledby="t-ta">
+  <div class="booking-in">
+    <h2 id="t-ta" data-en="Book your visit">Rezervoni vizitën</h2>
+    <form id="form" novalidate>
+      <div class="basket"><h3 data-en="In your booking">Në rezervimin tuaj</h3><ul id="basket"></ul></div>
+      <div class="fields three">
+        <label for="name"><span data-en="Your name">Emri juaj</span><input id="name" autocomplete="name" maxlength="60"></label>
+        <label for="date"><span data-en="Day">Dita</span><input id="date" type="date"></label>
+        <label for="time"><span data-en="Time">Ora</span><select id="time"></select></label>
+      </div>
+      <p class="error" id="error" role="alert"></p>
+      <button class="btn btn-dark" type="submit" data-en="Send on WhatsApp">Dërgo në WhatsApp</button>
+      <p class="hint" data-en="WhatsApp opens with the message ready. The booking is set once the salon replies. This page does not store your details.">Hapet WhatsApp me mesazhin gati. Rezervimi caktohet kur salloni ju përgjigjet. Kjo faqe nuk i ruan të dhënat tuaja.</p>
+    </form>
+  </div>
+</section>
+
+<!-- ============ PYETJE ============ -->
+<section class="faq" id="pyetje" aria-labelledby="t-py">
+  <h2 id="t-py" data-en="Before you come">Para se të vini</h2>
+  <div>
+    <details><summary data-en="Can I go from dark hair to blonde in one day?">A mund të kaloj nga e errët në bjonde brenda një dite?</summary><p data-en="It depends on your starting colour and earlier dyes. Often it is safer to do it in two or more visits so the hair stays healthy. We tell you at the consultation.">Varet nga ngjyra fillestare dhe bojërat e mëparshme. Shpesh është më e sigurt në dy ose më shumë vizita, që floku të mbetet i shëndetshëm. Ju themi në konsultë.</p></details>
+    <details><summary data-en="How long does balayage last?">Sa zgjat balayage?</summary><p data-en="Because there is no hard line at the roots, many clients refresh it every 3 to 6 months. The toner fades sooner, usually after 6 to 8 weeks.">Meqë nuk krijohet vijë e fortë te rrënjët, shumë kliente e freskojnë çdo 3 deri në 6 muaj. Toneri zbehet më shpejt, zakonisht pas 6 deri në 8 javësh.</p></details>
+    <details><summary data-en="How do I keep the shade at home?">Si ta mbaj nuancën në shtëpi?</summary><p data-en="Use a sulphate-free shampoo, wash with lukewarm water and use heat protection before the dryer or iron. For cool blondes, a purple shampoo once a week helps.">Përdorni shampo pa sulfate, lani me ujë të vakët dhe vendosni mbrojtës nxehtësie para fenit ose pistrës. Për bjonde të ftohta, ndihmon një shampo vjollcë një herë në javë.</p></details>
+    <details><summary data-en="I have an allergy or a sensitive scalp. What should I do?">Kam alergji ose lëkurë të ndjeshme. Çfarë bëj?</summary><p data-en="Tell us when you book. Ask for a patch test at least 48 hours before colouring, and do not colour if you have reacted to hair dye before without asking a doctor.">Na e thoni kur rezervoni. Kërkoni një provë në lëkurë të paktën 48 orë para ngjyrosjes. Nëse keni pasur reaksion nga boja më parë, pyesni mjekun para se të ngjyroseni.</p></details>
+    <details><summary data-en="Can I pay by card?">A mund të paguaj me kartë?</summary><p data-en="Yes, with Mastercard and Visa.">Po, me Mastercard dhe Visa.</p></details>
+  </div>
+</section>
+
+<!-- ============ KONTAKT ============ -->
+<section class="contact" id="kontakt" aria-labelledby="t-ko">
+  <div class="contact-text">
+    <h2 id="t-ko" data-en="Find us in Shkodër">Na gjeni në Shkodër</h2>
+    <address><span data-en="Gjuhadol area, Shkodër">Zona Gjuhadol, Shkodër</span><br><a href="tel:+355692281321">069 228 1321</a><br><a href="https://www.instagram.com/beauty.krijimi/" target="_blank" rel="noopener">@beauty.krijimi</a></address>
+    <table class="hours" id="hours"><caption class="sr" data-en="Opening hours">Orari</caption>
+      <tr data-d="1 2 3 4 5 6"><th scope="row" data-en="Monday to Saturday">E hënë deri të shtunë</th><td>08:30 – 13:00<br>15:00 – 19:00</td></tr>
+      <tr data-d="0"><th scope="row" data-en="Sunday">E diel</th><td data-en="Closed">Mbyllur</td></tr>
+    </table>
+    <a class="btn" href="https://www.google.com/maps/dir/?api=1&destination=42.0669105,19.5162208" target="_blank" rel="noopener" data-en="Get directions">Merrni drejtimin</a>
+  </div>
+  <div class="map"><p data-en="The map needs an internet connection.">Harta kërkon lidhje interneti.</p>
+    <iframe title="Harta: Beauty Krijimi" src="https://www.google.com/maps?q=Beauty+Krijimi,+Shkod%C3%ABr&z=17&output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe></div>
+</section>
+</main>
+
+<footer class="foot"><p>© <span id="year">2026</span> Beauty Krijimi, Shkodër</p></footer>
+<div class="bar"><a href="tel:+355692281321" data-en="Call">Telefono</a><a href="#takim"><span data-en="Book">Rezervo</span> <b id="count"></b></a></div>
+<script src="js/config.js"></script>
+<script src="js/it.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
