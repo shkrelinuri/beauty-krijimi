@@ -2,6 +2,10 @@
 
 Website for a beauty salon in Shkodër, Albania. Concept project, built with plain HTML, CSS and JavaScript.
 
+**Live demo:** https://beauty-krijimi.vercel.app
+
+![Homepage with the shade picker](docs/home.webp)
+
 The salon is known for balayage, so the homepage starts with the hair colour. You pick one of six shades, the photo changes, and the strands in the background (drawn on canvas) take the new colour.
 
 ## Features
